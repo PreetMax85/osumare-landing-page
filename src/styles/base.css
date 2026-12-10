@@ -93,6 +93,11 @@ button {
   top: 1rem;
 }
 
+section[id],
+header[id] {
+  scroll-margin-top: 96px;
+}
+
 .container {
   width: 100%;
   max-width: calc(var(--container-max) + var(--container-pad) * 2);
