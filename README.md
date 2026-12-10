@@ -1,5 +1,7 @@
 # Osumare — Real Estate Digital Marketing Landing Page
 
+**Live Preview:** https://preetmax85.github.io/osumare-landing-page/
+
 Responsive, accessible landing page built from the Osumare Marketing Solutions Figma design using semantic HTML5, modern CSS3, and lightweight vanilla JavaScript (bundled with Vite).
 
 ## Tech Stack
